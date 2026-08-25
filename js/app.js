@@ -559,8 +559,12 @@ setTimeout(finish, 4200); /* never trap the visitor behind the loader */
    10. SMOOTH SCROLL (progressive enhancement)
    ============================================================ */
 window.addEventListener('load', () => {
-  if (reduced || isTouch || typeof window.Lenis !== 'function') return;
-  const lenis = new window.Lenis({ duration: 1.05, smoothWheel: true });
+  // Progressive enhancement: only enable Lenis when the user hasn't requested reduced motion,
+  // the device supports hover (not touch), and the environment isn't low-power. On low-power
+  // devices the extra RAF work can cause delayed/laggy scrolling, so skip Lenis there.
+  if (reduced || isTouch || lowPower || typeof window.Lenis !== 'function') return;
+  // Reduce the duration so scroll responds more immediately while preserving smoothing.
+  const lenis = new window.Lenis({ duration: 0.45, smoothWheel: true });
   function raf(time) {
     lenis.raf(time);
     requestAnimationFrame(raf);
