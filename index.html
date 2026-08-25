@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aliyan Zafar — AI / ML Engineer</title>
+    <meta
+      name="description"
+      content="Aliyan Zafar is an AI / ML engineer in Islamabad building agentic multi-agent systems, MCP servers, hybrid RAG and applied computer-vision pipelines."
+    />
+    <meta name="theme-color" content="#07060b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aliyan Zafar — AI / ML Engineer" />
+    <meta
+      property="og:description"
+      content="Agentic AI engineer. Multi-agent systems, MCP servers, hybrid RAG, computer vision."
+    />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=clash-display@600,500,700&f[]=satoshi@400,500,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./style.css" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.183.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aliyan Zafar",
+        "jobTitle": "AI / ML Engineer",
+        "email": "mailto:malik.aliyan85@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
+        "sameAs": [
+          "https://github.com/aliyanz85",
+          "https://www.linkedin.com/in/aliyan-zafar-ai-al7y4n/",
+          "https://www.instagram.com/_aliyanz/"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ CURSOR ============ -->
+    <div class="cursor" data-cursor aria-hidden="true">
+      <span class="cursor__ring"></span>
+      <span class="cursor__dot"></span>
+      <span class="cursor__label"></span>
+    </div>
+
+    <!-- ============ PRELOADER ============ -->
+    <div class="loader" data-loader>
+      <div class="loader__inner">
+        <div class="loader__logo">
+          <svg viewBox="0 0 40 40" width="46" height="46" fill="none" aria-hidden="true">
+            <path
+              d="M20 3.5 36 34H4L20 3.5Z"
+              stroke="url(#lg1)"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path d="M12.5 25.5h15" stroke="url(#lg1)" stroke-width="2" stroke-linecap="round" />
+            <circle cx="20" cy="18" r="3.2" fill="url(#lg1)" />
+            <defs>
+              <linearGradient id="lg1" x1="4" y1="3" x2="36" y2="34">
+                <stop stop-color="#7BE8FF" />
+                <stop offset=".5" stop-color="#B79BFF" />
+                <stop offset="1" stop-color="#FF8AD8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <p class="loader__name">Aliyan Zafar</p>
+        <div class="loader__bar"><span data-loader-fill></span></div>
+        <p class="loader__pct mono"><span data-loader-pct>0</span>%</p>
+      </div>
+    </div>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav" data-nav>
+      <a class="nav__brand" href="#top" data-magnetic aria-label="Aliyan Zafar — home">
+        <svg viewBox="0 0 40 40" width="30" height="30" fill="none" aria-hidden="true">
+          <path
+            d="M20 3.5 36 34H4L20 3.5Z"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+          <path d="M12.5 25.5h15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="20" cy="18" r="3.2" fill="currentColor" />
+        </svg>
+        <span class="nav__brand-text">Aliyan<span class="nav__brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#about" data-navlink>About</a>
+        <a href="#experience" data-navlink>Experience</a>
+        <a href="#work" data-navlink>Work</a>
+        <a href="#skills" data-navlink>Stack</a>
+        <a href="#contact" data-navlink>Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch to light mode"></button>
+        <a
+          class="btn btn--ghost nav__resume"
+          href="./assets/Aliyan-Zafar-Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-magnetic
+          >Résumé</a
+        >
+        <button class="nav__burger" data-burger aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Stack</a>
+      <a href="#contact">Contact</a>
+      <a href="./assets/Aliyan-Zafar-Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+    </div>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
+        <div class="hero__noise" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="eyebrow mono" data-reveal>
+            <span class="pulse"></span> Islamabad, PK — open to AI engineering roles
+          </p>
+
+          <h1 class="hero__title">
+            <span class="line"><span data-hero-word>Agentic</span> <span data-hero-word>systems</span></span>
+            <span class="line"><span data-hero-word>that</span> <span data-hero-word class="grad">reason,</span></span>
+            <span class="line"><span data-hero-word class="grad">retrieve</span> <span data-hero-word>&amp;</span> <span data-hero-word class="grad">act.</span></span>
+          </h1>
+
+          <p class="hero__sub" data-reveal>
+            I'm <strong>Aliyan Zafar</strong> — an AI&nbsp;/&nbsp;ML engineer building multi-agent
+            platforms, MCP servers and computer-vision pipelines that survive production.
+          </p>
+
+          <div class="hero__cta" data-reveal>
+            <a class="btn btn--primary" href="#work" data-magnetic data-cursor-label="explore">
+              See the work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="mailto:malik.aliyan85@gmail.com" data-magnetic>
+              Let's talk
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__meta mono" aria-hidden="true">
+          <span data-hero-fps>drag · move · click the object</span>
+          <span class="hero__scroll">scroll<i></i></span>
+        </div>
+      </section>
+
+      <!-- ============ MARQUEE ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" data-marquee></div>
+      </div>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about" id="about">
+        <div class="section__head">
+          <p class="eyebrow mono" data-reveal>01 — About</p>
+          <h2 class="section__title" data-reveal-lines>
+            I build the layer where models stop being demos and start being systems.
+          </h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__body">
+            <p class="lead" data-reveal>
+              Agentic AI and full-stack engineer with production experience building multi-agent
+              systems, MCP servers and applied computer-vision pipelines. Comfortable across
+              FastAPI/Docker backends, LLM orchestration and independently deployed AI products.
+            </p>
+            <p data-reveal>
+              Most of my work lives in the same place: a model is easy, the orchestration around it
+              is not. Brokers, shared memory, tool permissions, retries, evaluation harnesses,
+              containers — that's the part I enjoy. Right now I'm at
+              <strong>Suits Consultants</strong> building <strong>Genie</strong>, an agentic platform
+              that runs Shopify operations autonomously, and I graduated in
+              <strong>Artificial Intelligence from FAST-NUCES</strong> in May 2026.
+            </p>
+            <ul class="about__list" role="list" data-reveal>
+              <li><span class="mono">01</span> Multi-agent orchestration &amp; A2A messaging</li>
+              <li><span class="mono">02</span> MCP servers, tool access, structured outputs</li>
+              <li><span class="mono">03</span> Hybrid RAG — dense vectors + knowledge graphs</li>
+              <li><span class="mono">04</span> Computer vision from paper to trained pipeline</li>
+            </ul>
+          </div>
+
+          <aside class="about__card" data-tilt data-reveal>
+            <div class="about__card-glow" aria-hidden="true"></div>
+            <p class="mono about__card-label">Currently</p>
+            <p class="about__card-role">AI Engineer</p>
+            <p class="about__card-org">Suits Consultants · Islamabad</p>
+            <div class="about__card-div" aria-hidden="true"></div>
+            <dl class="about__facts">
+              <div><dt>Focus</dt><dd>Agentic AI, MCP, RAG</dd></div>
+              <div><dt>Degree</dt><dd>BS Artificial Intelligence, FAST-NUCES</dd></div>
+              <div><dt>Base</dt><dd>Islamabad, Pakistan</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <ul class="stats" role="list" data-stats></ul>
+      </section>
+
+      <!-- ============ EXPERIENCE ============ -->
+      <section class="section experience" id="experience">
+        <div class="section__head">
+          <p class="eyebrow mono" data-reveal>02 — Trajectory</p>
+          <h2 class="section__title" data-reveal-lines>Where I've been shipping.</h2>
+        </div>
+        <ol class="timeline" data-timeline></ol>
+      </section>
+
+      <!-- ============ WORK / PROJECTS ============ -->
+      <section class="section work" id="work">
+        <div class="section__head">
+          <p class="eyebrow mono" data-reveal>03 — Selected work</p>
+          <h2 class="section__title" data-reveal-lines>
+            Ten builds. Each one gets its own geometry.
+          </h2>
+          <p class="section__note" data-reveal>
+            Pick a project — the particle field on the left rebuilds itself into that project's
+            shape. Move your cursor through it.
+          </p>
+        </div>
+
+        <div class="work__layout">
+          <div class="work__stage" data-work-stage>
+            <canvas data-work-canvas aria-hidden="true"></canvas>
+            <div class="work__stage-frame" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <p class="work__stage-tag mono" data-work-scene>orbit</p>
+          </div>
+
+          <div class="work__detail">
+            <div class="work__detail-inner" data-work-detail></div>
+          </div>
+
+          <ol class="work__list" data-work-list></ol>
+        </div>
+      </section>
+
+      <!-- ============ LAB ============ -->
+      <section class="section lab" id="lab">
+        <div class="section__head">
+          <p class="eyebrow mono" data-reveal>04 — The lab</p>
+          <h2 class="section__title" data-reveal-lines>Smaller things I built to find out how.</h2>
+        </div>
+        <ul class="lab__grid" role="list" data-lab></ul>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section skills" id="skills">
+        <div class="section__head">
+          <p class="eyebrow mono" data-reveal>05 — Stack</p>
+          <h2 class="section__title" data-reveal-lines>The toolkit, honestly sorted.</h2>
+        </div>
+        <div class="skills__grid" data-skills></div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="contact__glow" aria-hidden="true"></div>
+        <p class="eyebrow mono" data-reveal>06 — Contact</p>
+        <h2 class="contact__title" data-reveal-lines>Got an agent that needs a brain?</h2>
+        <a
+          class="contact__mail"
+          href="mailto:malik.aliyan85@gmail.com"
+          data-magnetic
+          data-cursor-label="write"
+          >malik.aliyan85@gmail.com</a
+        >
+        <div class="contact__actions" data-reveal>
+          <a
+            class="btn btn--primary"
+            href="./assets/Aliyan-Zafar-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-magnetic
+            >Open résumé (PDF)</a
+          >
+          <a class="btn btn--ghost" href="tel:+923048522171" data-magnetic>+92 304 8522171</a>
+        </div>
+        <ul class="contact__socials" role="list" data-socials></ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="mono">© <span data-year></span> Aliyan Zafar — Islamabad, Pakistan</p>
+      <p class="mono footer__built">Built with Three.js · GSAP · a lot of coffee</p>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
