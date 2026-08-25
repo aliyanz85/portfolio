@@ -367,8 +367,8 @@ document.addEventListener('keydown', (e) => {
 /* ============================================================
    6. THEME
    ============================================================ */
-const sun = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>`;
-const moon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.4A8.6 8.6 0 1 1 9.6 3.5a6.9 6.9 0 0 0 10.9 10.9Z"/></svg>`;
+const sun = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.8 4.8l1.5 1.5M17.7 17.7l1.5 1.5M2.6 12h2.2M19.2 12h2.2M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"/></svg>`;
+const moon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.4A8.6 8.6 0 1 1 9.6 3.5a6.9 6.9 0 0 0 10.9 10.9z"/></svg>`;
 const themeBtn = $('[data-theme-toggle]');
 function paintTheme() {
   const dark = isDark();
@@ -559,8 +559,12 @@ setTimeout(finish, 4200); /* never trap the visitor behind the loader */
    10. SMOOTH SCROLL (progressive enhancement)
    ============================================================ */
 window.addEventListener('load', () => {
-  if (reduced || isTouch || typeof window.Lenis !== 'function') return;
-  const lenis = new window.Lenis({ duration: 1.05, smoothWheel: true });
+  // Progressive enhancement: only enable Lenis when the user hasn't requested reduced motion,
+  // the device supports hover (not touch), and the environment isn't low-power. On low-power
+  // devices the extra RAF work can cause delayed/laggy scrolling, so skip Lenis there.
+  if (reduced || isTouch || lowPower || typeof window.Lenis !== 'function') return;
+  // Reduce the duration so scroll responds more immediately while preserving smoothing.
+  const lenis = new window.Lenis({ duration: 0.45, smoothWheel: true });
   function raf(time) {
     lenis.raf(time);
     requestAnimationFrame(raf);
